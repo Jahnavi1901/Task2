@@ -1,5 +1,4 @@
 # Task2
-Here’s a clean, professional **GitHub README** you can use for your project 👇
 
 ---
 
